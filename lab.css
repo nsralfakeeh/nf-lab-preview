@@ -1,0 +1,26 @@
+*{box-sizing:border-box}body{--accent-gold:#c6a66b;--accent-tech:#38bdf8;--border-strong:#4a5261;--text-primary:#f1f5f9;--text-secondary:#cbd5e1;margin:0;background:#080d16;color:var(--text-primary);font:17px/1.55 system-ui,sans-serif}header{display:flex;align-items:center;justify-content:space-between;margin-inline:4%;border-bottom:1px solid #796649;padding:1rem 0}b{color:var(--accent-gold);font: bold 2rem Arial}a{color:inherit;text-underline-offset:5px;padding:.6rem}button{background:transparent;font:inherit}main{min-height:80vh;display:grid;align-items:center}section.lab{width:100%;min-width:0}svg{display:block} @media(max-width:52rem){body{font-size:16px}header{padding:.2rem 0}}
+  .lab {display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:center;
+    max-inline-size:90rem;margin-inline:auto;padding:clamp(1rem,4vw,4rem);gap:2rem;color:var(--text-primary)}
+  strong,h1 span {color:var(--accent-gold)}
+  h1 {font-size:clamp(2rem,4vw,4rem);line-height:1.24;margin-block:1rem}
+  p {line-height:1.8;color:var(--text-secondary);margin-block:1rem}
+  .key {display:flex;gap:1rem;flex-wrap:wrap;border-block-start:1px solid var(--border-strong);padding-block-start:1rem}
+  .key span::before {content:'';display:inline-block;inline-size:1rem;block-size:.28rem;
+    margin-inline-end:.5rem;vertical-align:middle;background:var(--accent-gold)}
+  .key span+span::before {background:var(--accent-tech)}
+  button {border:1px solid var(--accent-gold);border-radius:3rem;padding:.8rem 1.6rem;color:var(--text-primary);cursor:pointer}
+  button:is(:hover,:focus-visible) {outline:3px solid var(--accent-tech);outline-offset:4px}
+  svg {width:100%;background:radial-gradient(ellipse,#162b44,#080d16 75%);border-radius:1rem}
+  .primary {stroke:#ffd383}
+  .backup {stroke:#526681}
+  .flow,.break {opacity:0}
+  [data-outage=true] .primary {stroke:#ff795f;stroke-dasharray:64 36}
+  [data-outage=true] .key span:first-child::before {background:#ff795f}
+  [data-outage=true] .backup {stroke:#0797cf}
+  [data-outage=true] .break {opacity:1}
+  [data-outage=true] .flow {opacity:1;stroke:#bdf9ff;filter:drop-shadow(0 0 5px #38bdf8)}
+  @media(prefers-reduced-motion:no-preference) {
+    [data-outage=true] .flow {animation:packets 1s linear 4}
+    @keyframes packets {to {stroke-dashoffset:-128}}
+  }
+  @media(max-width:52rem) {.lab {grid-template-columns:minmax(0,1fr);gap:1rem} svg {grid-row:1;max-height:42vh}}

@@ -1,0 +1,35 @@
+<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'"><title>NF | Infrastructure lab</title><link rel="stylesheet" href="lab.css"><script src="lab.js" defer></script></head><body><header><b dir="ltr">NF</b><a href="./" lang="ar">العربية</a></header><main><section class="lab" data-lab data-outage="true">
+    <div class="copy">
+      <strong>Infrastructure lab</strong>
+      <h1>One link down.<br/><span>Still connected.</span></h1>
+      <p>A training simulation showing how traffic switches to a backup path when the primary link between two fictional sites fails.</p>
+      <div class="key"><span>Primary path</span><span>Backup path</span></div>
+      <p role="status" data-up="Traffic is using the primary link." data-down="Primary link down. Traffic is now using the backup path.">Primary link down. Traffic is now using the backup path.</p>
+      <button hidden data-start="Simulate outage" data-reset="Restore primary link">Simulate outage</button>
+    </div>
+    <svg dir="ltr" viewBox="0 0 730 560" role="img" aria-label="Two sites shaped like the letters NF connected by a short primary link and a curved backup path.">
+      <defs>
+        <linearGradient id="edge" x2="0.6" y2="1">
+          <stop stop-color="#fff2c8"/><stop offset=".35" stop-color="#926632"/>
+          <stop offset=".65" stop-color="#ffe6a5"/><stop offset="1" stop-color="#b38a50"/>
+        </linearGradient>
+        <pattern id="racks" width="37" height="48" patternUnits="userSpaceOnUse" x="48" y="60">
+          <rect width="37" height="48" fill="#080d16"/>
+          <rect x="3" y="2" width="31" height="43" rx="3" fill="#17283d" stroke="#46556a"/>
+          <g transform="translate(6 6)"><rect width="25" height="5" fill="#050c18"/><path d="M3 2H14" stroke="#32455d"/><circle cx="21" cy="2" r="1.2" fill="#62dcff"/></g><g transform="translate(6 13)"><rect width="25" height="5" fill="#050c18"/><path d="M3 2H14" stroke="#32455d"/><circle cx="21" cy="2" r="1.2" fill="#62dcff"/></g><g transform="translate(6 20)"><rect width="25" height="5" fill="#050c18"/><path d="M3 2H14" stroke="#32455d"/><circle cx="21" cy="2" r="1.2" fill="#62dcff"/></g><g transform="translate(6 27)"><rect width="25" height="5" fill="#050c18"/><path d="M3 2H14" stroke="#32455d"/><circle cx="21" cy="2" r="1.2" fill="#62dcff"/></g><g transform="translate(6 34)"><rect width="25" height="5" fill="#050c18"/><path d="M3 2H14" stroke="#32455d"/><circle cx="21" cy="2" r="1.2" fill="#62dcff"/></g>
+        </pattern>
+      </defs>
+      <g transform="translate(34 0) skewX(-5)">
+        <path d="M48 402V60H122L248 252V60H322V402H248L122 210V402Z M412 402V60H678V134H486V208H630V282H486V402Z" transform="translate(0 24)" fill="#111d2f" stroke="#c6a66b"/><path d="M48 402V60H122L248 252V60H322V402H248L122 210V402Z M412 402V60H678V134H486V208H630V282H486V402Z" transform="translate(0 22)" fill="#111d2f" stroke="#263348"/><path d="M48 402V60H122L248 252V60H322V402H248L122 210V402Z M412 402V60H678V134H486V208H630V282H486V402Z" transform="translate(0 20)" fill="#111d2f" stroke="#263348"/><path d="M48 402V60H122L248 252V60H322V402H248L122 210V402Z M412 402V60H678V134H486V208H630V282H486V402Z" transform="translate(0 18)" fill="#111d2f" stroke="#263348"/><path d="M48 402V60H122L248 252V60H322V402H248L122 210V402Z M412 402V60H678V134H486V208H630V282H486V402Z" transform="translate(0 16)" fill="#111d2f" stroke="#263348"/><path d="M48 402V60H122L248 252V60H322V402H248L122 210V402Z M412 402V60H678V134H486V208H630V282H486V402Z" transform="translate(0 14)" fill="#111d2f" stroke="#263348"/><path d="M48 402V60H122L248 252V60H322V402H248L122 210V402Z M412 402V60H678V134H486V208H630V282H486V402Z" transform="translate(0 12)" fill="#111d2f" stroke="#263348"/><path d="M48 402V60H122L248 252V60H322V402H248L122 210V402Z M412 402V60H678V134H486V208H630V282H486V402Z" transform="translate(0 10)" fill="#111d2f" stroke="#263348"/><path d="M48 402V60H122L248 252V60H322V402H248L122 210V402Z M412 402V60H678V134H486V208H630V282H486V402Z" transform="translate(0 8)" fill="#111d2f" stroke="#263348"/><path d="M48 402V60H122L248 252V60H322V402H248L122 210V402Z M412 402V60H678V134H486V208H630V282H486V402Z" transform="translate(0 6)" fill="#111d2f" stroke="#263348"/><path d="M48 402V60H122L248 252V60H322V402H248L122 210V402Z M412 402V60H678V134H486V208H630V282H486V402Z" transform="translate(0 4)" fill="#111d2f" stroke="#263348"/><path d="M48 402V60H122L248 252V60H322V402H248L122 210V402Z M412 402V60H678V134H486V208H630V282H486V402Z" transform="translate(0 2)" fill="#111d2f" stroke="#263348"/>
+        <path d="M48 402V60H122L248 252V60H322V402H248L122 210V402Z M412 402V60H678V134H486V208H630V282H486V402Z" fill="url(#racks)" stroke="url(#edge)" stroke-width="6"/>
+        <g fill="none" stroke-linecap="round">
+          <path class="primary" d="M285 160H449" stroke-width="8"/>
+          <path class="backup" d="M285 160V364C285 526 449 526 449 364V160" stroke-width="9"/>
+          <path class="flow" d="M88 108L285 362C285 526 449 526 449 364V245H596" stroke-width="4" stroke-dasharray="10 22"/>
+          <path class="break" d="M355 148L379 172M355 172L379 148" stroke="#ff795f" stroke-width="7"/>
+        </g>
+        <circle cx="285" cy="160" r="10" fill="#fff4ce" stroke="#c6a66b" stroke-width="4"/><circle cx="449" cy="160" r="10" fill="#fff4ce" stroke="#c6a66b" stroke-width="4"/>
+      </g>
+    </svg>
+  </section>
+</main></body></html>
